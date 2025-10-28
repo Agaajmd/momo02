@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+
+# Disallow internal and build-specific paths
+Disallow: /admin/
+Disallow: /api/
+Disallow: /_next/
+Disallow: /private/
+
+# Point to the canonical sitemap
+Sitemap: https://momoflorist.com/sitemap.xml
